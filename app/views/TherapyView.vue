@@ -486,9 +486,7 @@ async function submitForm() {
             </p>
             <ul class="m-0 p-0 list-none flex flex-col gap-3 text-[15px] text-[#2C3E35]/85">
               <li class="flex gap-2.5 items-center"><Check class="w-[18px] h-[18px] text-[#D9826C] shrink-0" aria-hidden="true" />Sesiones 100% online por Google Meet</li>
-              <li class="flex gap-2.5 items-center"><Check class="w-[18px] h-[18px] text-[#D9826C] shrink-0" aria-hidden="true" />Individual 60 € · Pareja 70 € · 50–55 min</li>
               <li class="flex gap-2.5 items-center"><Check class="w-[18px] h-[18px] text-[#D9826C] shrink-0" aria-hidden="true" />En castellano o en catalán</li>
-              <li class="flex gap-2.5 items-center"><Check class="w-[18px] h-[18px] text-[#D9826C] shrink-0" aria-hidden="true" />Todo lo que escribas es confidencial</li>
             </ul>
           </div>
 

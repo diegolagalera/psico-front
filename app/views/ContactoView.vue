@@ -87,7 +87,6 @@ async function submitForm() {
             <RouterLink v-reveal to="/terapia-online#reservar" class="cv-card text-[#2C3E35] bg-white border border-[#EAE4DC] rounded-[28px] p-9 flex flex-col gap-3.5">
               <span class="text-xs tracking-[0.12em] uppercase font-bold text-[#4A6B5D]">Quiero empezar terapia</span>
               <span class="font-editorial text-[32px] font-semibold leading-[1.15]">Terapia individual o de pareja</span>
-              <span class="text-[15px] leading-relaxed text-[#2C3E35]/80">Individual 60 € · Pareja 70 € · Sesiones de 50–55 minutos por Google Meet.</span>
               <span class="mt-auto pt-2 text-[15px] font-semibold text-[#A9553F] flex items-center gap-2">Pedir primera sesión <ArrowRight class="w-4 h-4" aria-hidden="true" /></span>
             </RouterLink>
           </div>
